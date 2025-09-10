@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yogo Fusion t</title>
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+<link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon">
+<link rel="icon" type="image/png" href="images/favicon.png">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="about.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+    
+</head>
+<body>
+
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="spinner"></div>
+        <h1 class="preloader-logo"></h1>
+        <p class="preloader-text">Loading delicious treats...</p>
+    </div>
+    
+<!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+    <img src="images/logo.svg" alt="Yogo Fusion Logo" class="logo-img">
+    Yogo Fusion
+            </a>
+            
+            <ul class="nav-links" id="navLinks">
+               <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="Viewallproducts.html">Menu</a></li>
+                <li><a href="Contactus.html">Contact Us</a></li>
+                
+                <li class="search-container">
+                    <input type="text" class="search-bar" placeholder="Search...">
+                    <button class="search-btn"><i class="fas fa-search"></i></button>
+                </li>
+                
+                <li class="auth-buttons">
+                    
+                    <a href="login.html" class="btn btn-signup">Login</a>
+                </li>
+            </ul>
+            
+            <div class="cart-icon" onclick="toggleCart()">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="cart-count" id="cartCount">3</span>
+            </div>
+            
+            <div class="menu-toggle" id="menuToggle" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Place this below your navbar in index.html -->
+<div class="hero-slider">
+    <div class="hero-slide active" style="background-image: url('images/vanilla.jpg');">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Welcome to Yogo Fusion</h1>
+            <a href="#order" class="hero-btn">Order Now</a>
+            <a href="#menu" class="hero-btn">Explore More</a>
+        </div>
+    </div>
+    <div class="hero-slide" style="background-image: url('images/grandnola2\ \(1\).jpg');">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Welcome to Yogo Fusion</h1>
+            <a href="#order" class="hero-btn">Order Now</a>
+            <a href="#menu" class="hero-btn">Explore More</a>
+        </div>
+    </div>
+    <div class="hero-slide" style="background-image: url('images/grandnola2\ \(2\).jpg');">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Welcome to Yogo Fusion</h1>
+            <a href="#order" class="hero-btn">Order Now</a>
+            <a href="#menu" class="hero-btn">Explore More</a>
+        </div>
+    </div>
+     <div class="hero-slide" style="background-image: url('images/Pastry_baking-processes-e1593464950587.jpg');">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Welcome to Yogo Fusion</h1>
+            <a href="#order" class="hero-btn">Order Now</a>
+            <a href="#menu" class="hero-btn">Explore More</a>
+        </div>
+    </div>
+     <div class="hero-slide" style="background-image: url('images/bread.jpg');">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Welcome to Yogo Fusion</h1>
+            <a href="#order" class="hero-btn">Order Now</a>
+            <a href="#menu" class="hero-btn">Explore More</a>
+        </div>
+    </div>
+     <div class="hero-slide" style="background-image: url('images/cupcake.jpg');">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Welcome to Yogo Fusion</h1>
+            <a href="#order" class="hero-btn">Order Now</a>
+            <a href="#menu" class="hero-btn">Explore More</a>
+        </div>
+    </div>
+     <div class="hero-slide" style="background-image: url('images/keto-strawberry-yogurt.jpeg');">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Welcome to Yogo Fusion</h1>
+            <a href="#order" class="hero-btn">Order Now</a>
+            <a href="#menu" class="hero-btn">Explore More</a>
+        </div>
+    </div>
+    <button class="hero-prev">&#10094;</button>
+    <button class="hero-next">&#10095;</button>
+</div>
+
+
+<!-- Our Story Section -->
+    <section class="our-story">
+        <div class="container">
+            <div class="story-content">
+                <div class="story-text">
+                    <h2>Our Story</h2>
+                    <p>Yogo Fusion was born from a simple passion for creating delicious, healthy yogurt treats that bring joy to people's lives. Founded in 2018 by two friends with a shared love for yogurt and innovative flavors, our journey began in a small kitchen experimenting with different yogurt recipes and flavor combinations.</p>
+                    <p>What started as a small pop-up shop quickly grew into a beloved local destination. Our commitment to quality ingredients, creative recipes, and exceptional customer service helped us build a loyal following. Today, Yogo Fusion has multiple locations across the country, but we still maintain the same passion and dedication to crafting the perfect yogurt experience.</p>
+                    <p>We take pride in sourcing our ingredients locally whenever possible, supporting sustainable farming practices, and creating a welcoming environment where everyone can enjoy a delicious, guilt-free treat. Every cup of Yogo Fusion yogurt is made with care, creativity, and a commitment to excellence.</p>
+                </div>
+                <div class="story-image">
+                    <img src="https://images.unsplash.com/photo-1488477304112-4944851de03d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Yogo Fusion Story">
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Mission & Values Section -->
+    <section class="mission-values">
+        <div class="container">
+            <div class="mission-content">
+                <h2>Our Mission & Values</h2>
+                <p>At Yogo Fusion, our mission is to create delicious, nutritious yogurt treats that bring joy to our customers while promoting health and sustainability. We believe that healthy food should never compromise on taste, and we're committed to proving that with every serving.</p>
+                
+                <div class="values-container">
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <i class="fas fa-leaf"></i>
+                        </div>
+                        <h3>Quality Ingredients</h3>
+                        <p>We source the freshest, highest-quality ingredients, prioritizing local and organic options whenever possible.</p>
+                    </div>
+                    
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <h3>Health & Wellness</h3>
+                        <p>We're committed to creating treats that nourish the body and support overall wellness without sacrificing flavor.</p>
+                    </div>
+                    
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <i class="fas fa-recycle"></i>
+                        </div>
+                        <h3>Sustainability</h3>
+                        <p>We strive to minimize our environmental impact through sustainable practices in all aspects of our business.</p>
+                    </div>
+                    
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3>Community</h3>
+                        <p>We believe in building strong communities and giving back through partnerships with local organizations.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Team Section -->
+    <section class="team-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Meet Our Team</h2>
+                <p>The passionate people behind your favorite yogurt creations</p>
+            </div>
+            
+            <div class="team-container">
+                <div class="team-member">
+                    <div class="member-img">
+                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=688&q=80" alt="Sarah Johnson">
+                    </div>
+                    <div class="member-info">
+                        <h3>Sarah Johnson</h3>
+                        <p>Co-Founder & CEO</p>
+                        <div class="member-social">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="team-member">
+                    <div class="member-img">
+                        <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=687&q=80" alt="Michael Chen">
+                    </div>
+                    <div class="member-info">
+                        <h3>Michael Chen</h3>
+                        <p>Co-Founder & Head Chef</p>
+                        <div class="member-social">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="team-member">
+                    <div class="member-img">
+                        <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=761&q=80" alt="Emily Rodriguez">
+                    </div>
+                    <div class="member-info">
+                        <h3>Emily Rodriguez</h3>
+                        <p>Nutritionist</p>
+                        <div class="member-social">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="team-member">
+                    <div class="member-img">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=687&q=80" alt="David Wilson">
+                    </div>
+                    <div class="member-info">
+                        <h3>David Wilson</h3>
+                        <p>Operations Manager</p>
+                        <div class="member-social">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+
+
+
+
+<footer>
+        <div class="footer-container">
+            <div class="footer-logo">
+                <img src="images/logo.svg" alt="Yogo Fusion Logo">
+                <span class="footer-brand"></span>
+            </div>
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Navigation</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#contact">Contact Us</a></li>
+                        <li><a href="viewallproducts.html">Menu</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#services">Our Services</a></li>
+                        <li><a href="#blog">Blog</a></li>
+                        <li><a href="#careers">Careers</a></li>
+                        <li><a href="#privacy">Privacy Policy</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <div class="social-links">
+                        <a href="#" class="social-link facebook" title="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="social-link whatsapp" title="WhatsApp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="#" class="social-link instagram" title="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-link tiktok" title="TikTok">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+                        <a href="#" class="social-link twitter" title="X (Twitter)">
+                            <i class="fab fa-x-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 Yogo Fusion All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="main.js"></script>
+    <script src="preload.js"></script>
+</body>
+</html>
+
+
+
+

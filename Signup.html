@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yogo Fusion t</title>
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+<link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon">
+<link rel="icon" type="image/png" href="images/favicon.png">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="Sign.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+
+
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="spinner"></div>
+        <h1 class="preloader-logo"></h1>
+        <p class="preloader-text">Loading delicious treats...</p>
+    </div>
+    
+<!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+    <img src="images/logo.svg" alt="Yogo Fusion Logo" class="logo-img">
+    Yogo Fusion
+            </a>
+            
+            <ul class="nav-links" id="navLinks">
+               <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="Viewallproducts.html">Menu</a></li>
+                <li><a href="Contactus.html">Contact Us</a></li>
+                
+                <li class="search-container">
+                    <input type="text" class="search-bar" placeholder="Search...">
+                    <button class="search-btn"><i class="fas fa-search"></i></button>
+                </li>
+                
+                <li class="auth-buttons">
+                    
+                    <a href="login.html" class="btn btn-signup">Login</a>
+                </li>
+            </ul>
+            
+            <div class="cart-icon" onclick="toggleCart()">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="cart-count" id="cartCount">3</span>
+            </div>
+            
+            <div class="menu-toggle" id="menuToggle" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Place this below your navbar in index.html -->
+<div class="hero-slider">
+    <div class="hero-slide active" style="background-image: url('images/vanilla.jpg');">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Welcome to Yogo Fusion</h1>
+            <a href="#order" class="hero-btn">Order Now</a>
+            <a href="#menu" class="hero-btn">Explore More</a>
+        </div>
+    </div>
+    <div class="hero-slide" style="background-image: url('images/grandnola2\ \(1\).jpg');">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Welcome to Yogo Fusion</h1>
+            <a href="#order" class="hero-btn">Order Now</a>
+            <a href="#menu" class="hero-btn">Explore More</a>
+        </div>
+    </div>
+    <div class="hero-slide" style="background-image: url('images/grandnola2\ \(2\).jpg');">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Welcome to Yogo Fusion</h1>
+            <a href="#order" class="hero-btn">Order Now</a>
+            <a href="#menu" class="hero-btn">Explore More</a>
+        </div>
+    </div>
+     <div class="hero-slide" style="background-image: url('images/Pastry_baking-processes-e1593464950587.jpg');">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Welcome to Yogo Fusion</h1>
+            <a href="#order" class="hero-btn">Order Now</a>
+            <a href="#menu" class="hero-btn">Explore More</a>
+        </div>
+    </div>
+     <div class="hero-slide" style="background-image: url('images/bread.jpg');">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Welcome to Yogo Fusion</h1>
+            <a href="#order" class="hero-btn">Order Now</a>
+            <a href="#menu" class="hero-btn">Explore More</a>
+        </div>
+    </div>
+     <div class="hero-slide" style="background-image: url('images/cupcake.jpg');">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Welcome to Yogo Fusion</h1>
+            <a href="#order" class="hero-btn">Order Now</a>
+            <a href="#menu" class="hero-btn">Explore More</a>
+        </div>
+    </div>
+     <div class="hero-slide" style="background-image: url('images/keto-strawberry-yogurt.jpeg');">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Welcome to Yogo Fusion</h1>
+            <a href="#order" class="hero-btn">Order Now</a>
+            <a href="#menu" class="hero-btn">Explore More</a>
+        </div>
+    </div>
+    <button class="hero-prev">&#10094;</button>
+    <button class="hero-next">&#10095;</button>
+</div>
+
+
+<!-- Sign Up Section -->
+    <section class="signup-section">
+        <div class="container">
+            <div class="signup-container">
+                <div class="signup-header">
+                    <h2>Create an Account</h2>
+                    <p>Join Yogo Fusion to enjoy exclusive offers and easy ordering</p>
+                </div>
+                
+                <form id="signupForm" class="signup-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="firstName">First Name</label>
+                            <input type="text" id="firstName" class="form-control" placeholder="Enter your first name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="lastName">Last Name</label>
+                            <input type="text" id="lastName" class="form-control" placeholder="Enter your last name" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" class="form-control" placeholder="Enter your email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" class="form-control" placeholder="Enter your phone number">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" class="form-control" placeholder="Create a password" required>
+                        <div class="password-strength">
+                            <div class="strength-meter"></div>
+                        </div>
+                        <div class="strength-text">Password strength: <span id="strengthText">None</span></div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="confirmPassword">Confirm Password</label>
+                        <input type="password" id="confirmPassword" class="form-control" placeholder="Confirm your password" required>
+                    </div>
+                    
+                    <div class="terms-checkbox">
+                        <input type="checkbox" id="terms" required>
+                        <label for="terms">I agree to the <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a> of Yogo Fusion.</label>
+                    </div>
+                    
+                    <div class="terms-checkbox">
+                        <input type="checkbox" id="newsletter">
+                        <label for="newsletter">Subscribe to our newsletter to receive updates, promotions, and special offers.</label>
+                    </div>
+                    
+                    <button type="submit" class="signup-btn">Create Account</button>
+                    
+                    <div class="social-signup">
+                        <p>Or sign up with</p>
+                        <div class="social-icons">
+                            <a href="#" class="social-icon facebook"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="social-icon google"><i class="fab fa-google"></i></a>
+                            <a href="#" class="social-icon twitter"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="social-icon apple"><i class="fab fa-apple"></i></a>
+                        </div>
+                    </div>
+                    
+                    <div class="login-link">
+                        <p>Already have an account? <a href="login.html">Login</a></p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+    
+<!-- Sign Up Form Script -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Password strength checker
+            const passwordInput = document.getElementById('password');
+            const strengthMeter = document.querySelector('.strength-meter');
+            const strengthText = document.getElementById('strengthText');
+            
+            passwordInput.addEventListener('input', function() {
+                const password = this.value;
+                let strength = 0;
+                
+                // Check password length
+                if (password.length >= 8) {
+                    strength += 1;
+                }
+                
+                // Check for mixed case
+                if (password.match(/[a-z]/) && password.match(/[A-Z]/)) {
+                    strength += 1;
+                }
+                
+                // Check for numbers
+                if (password.match(/[0-9]/)) {
+                    strength += 1;
+                }
+                
+                // Check for special characters
+                if (password.match(/[^a-zA-Z0-9]/)) {
+                    strength += 1;
+                }
+                
+                // Update strength meter
+                switch (strength) {
+                    case 0:
+                        strengthMeter.className = 'strength-meter';
+                        strengthText.textContent = 'None';
+                        break;
+                    case 1:
+                        strengthMeter.className = 'strength-meter weak';
+                        strengthText.textContent = 'Weak';
+                        break;
+                    case 2:
+                    case 3:
+                        strengthMeter.className = 'strength-meter medium';
+                        strengthText.textContent = 'Medium';
+                        break;
+                    case 4:
+                        strengthMeter.className = 'strength-meter strong';
+                        strengthText.textContent = 'Strong';
+                        break;
+                }
+            });
+            
+            // Password confirmation check
+            const confirmPasswordInput = document.getElementById('confirmPassword');
+            
+            confirmPasswordInput.addEventListener('input', function() {
+                if (this.value !== passwordInput.value) {
+                    this.setCustomValidity('Passwords do not match');
+                } else {
+                    this.setCustomValidity('');
+                }
+            });
+            
+            // Sign up form submission
+            const signupForm = document.getElementById('signupForm');
+            
+            if (signupForm) {
+                signupForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    // Get form values
+                    const firstName = document.getElementById('firstName').value;
+                    const lastName = document.getElementById('lastName').value;
+                    const email = document.getElementById('email').value;
+                    const phone = document.getElementById('phone').value;
+                    const password = document.getElementById('password').value;
+                    const confirmPassword = document.getElementById('confirmPassword').value;
+                    const terms = document.getElementById('terms').checked;
+                    const newsletter = document.getElementById('newsletter').checked;
+                    
+                    // Validate passwords match
+                    if (password !== confirmPassword) {
+                        alert('Passwords do not match!');
+                        return;
+                    }
+                    
+                    // In a real implementation, this would send the signup data to a server
+                    // For now, just show a success message and redirect to login page
+                    alert(`Thank you for signing up, ${firstName}! Your account has been created successfully.`);
+                    
+                    // Redirect to login page after successful signup
+                    window.location.href = 'login.html';
+                });
+            }
+        });
+    </script>
+
+
+
+
+
+<footer>
+        <div class="footer-container">
+            <div class="footer-logo">
+                <img src="images/logo.svg" alt="Yogo Fusion Logo">
+                <span class="footer-brand"></span>
+            </div>
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Navigation</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#contact">Contact Us</a></li>
+                        <li><a href="viewallproducts.html">Menu</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#services">Our Services</a></li>
+                        <li><a href="#blog">Blog</a></li>
+                        <li><a href="#careers">Careers</a></li>
+                        <li><a href="#privacy">Privacy Policy</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <div class="social-links">
+                        <a href="#" class="social-link facebook" title="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="social-link whatsapp" title="WhatsApp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="#" class="social-link instagram" title="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-link tiktok" title="TikTok">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+                        <a href="#" class="social-link twitter" title="X (Twitter)">
+                            <i class="fab fa-x-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 Yogo Fusion All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="main.js"></script>
+    <script src="preload.js"></script>
+</body>
+</html>
+
+

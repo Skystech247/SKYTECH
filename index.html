@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yogo Fusion t</title>
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+<link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon">
+<link rel="icon" type="image/png" href="images/favicon.png">
+
+    <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="spinner"></div>
+        <h1 class="preloader-logo"></h1>
+        <p class="preloader-text">Loading delicious treats...</p>
+    </div>
+    
+<!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+    <img src="images/logo.svg" alt="Yogo Fusion Logo" class="logo-img">
+    Yogo Fusion
+            </a>
+            
+            <ul class="nav-links" id="navLinks">
+               <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="Viewallproducts.html">Menu</a></li>
+                <li><a href="Contactus.html">Contact Us</a></li>
+                
+                <li class="search-container">
+                    <input type="text" class="search-bar" placeholder="Search...">
+                    <button class="search-btn"><i class="fas fa-search"></i></button>
+                </li>
+                
+                <li class="auth-buttons">
+                    
+                    <a href="login.html" class="btn btn-signup">Login</a>
+                </li>
+            </ul>
+            
+            <div class="cart-icon" onclick="toggleCart()">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="cart-count" id="cartCount">3</span>
+            </div>
+            
+            <div class="menu-toggle" id="menuToggle" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Place this below your navbar in index.html -->
+<div class="hero-slider">
+    <div class="hero-slide active" style="background-image: url('images/vanilla.jpg');">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Welcome to Yogo Fusion</h1>
+            <a href="#order" class="hero-btn">Order Now</a>
+            <a href="#menu" class="hero-btn">Explore More</a>
+        </div>
+    </div>
+    <div class="hero-slide" style="background-image: url('images/grandnola2\ \(1\).jpg');">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Welcome to Yogo Fusion</h1>
+            <a href="#order" class="hero-btn">Order Now</a>
+            <a href="#menu" class="hero-btn">Explore More</a>
+        </div>
+    </div>
+    <div class="hero-slide" style="background-image: url('images/grandnola2\ \(2\).jpg');">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Welcome to Yogo Fusion</h1>
+            <a href="#order" class="hero-btn">Order Now</a>
+            <a href="#menu" class="hero-btn">Explore More</a>
+        </div>
+    </div>
+     <div class="hero-slide" style="background-image: url('images/Pastry_baking-processes-e1593464950587.jpg');">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Welcome to Yogo Fusion</h1>
+            <a href="#order" class="hero-btn">Order Now</a>
+            <a href="#menu" class="hero-btn">Explore More</a>
+        </div>
+    </div>
+     <div class="hero-slide" style="background-image: url('images/bread.jpg');">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Welcome to Yogo Fusion</h1>
+            <a href="#order" class="hero-btn">Order Now</a>
+            <a href="#menu" class="hero-btn">Explore More</a>
+        </div>
+    </div>
+     <div class="hero-slide" style="background-image: url('images/cupcake.jpg');">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Welcome to Yogo Fusion</h1>
+            <a href="#order" class="hero-btn">Order Now</a>
+            <a href="#menu" class="hero-btn">Explore More</a>
+        </div>
+    </div>
+     <div class="hero-slide" style="background-image: url('images/keto-strawberry-yogurt.jpeg');">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Welcome to Yogo Fusion</h1>
+            <a href="#order" class="hero-btn">Order Now</a>
+            <a href="#menu" class="hero-btn">Explore More</a>
+        </div>
+    </div>
+    <button class="hero-prev">&#10094;</button>
+    <button class="hero-next">&#10095;</button>
+</div>
+
+
+ <!-- About Yogurt Section -->
+    <section class="about-section">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>The Magic of Yogurt</h3>
+                    <p>Yogurt is a dairy product made by fermenting milk with a yogurt culture. It provides numerous health benefits including improved digestion, stronger immune system, and better bone health due to its high calcium content.</p>
+                    <p>At Yogo Fusion, we take pride in crafting the perfect yogurt experience. Our yogurt is made fresh daily using locally sourced milk and the finest ingredients. We carefully control the fermentation process to achieve the perfect balance of flavor and texture.</p>
+                    <p>Whether you prefer classic flavors or innovative combinations, our yogurt offers a delicious way to nourish your body and delight your taste buds.</p>
+                    <a href="about.html" class="btn">Learn More About Us</a>
+                </div>
+                <div class="about-image">
+                    <img src="images/grandnola2 (3).jpg" alt="Delicious Yogurt">
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+<!-- Add this where you want your Best Selling Products section in index.html -->
+<section class="best-selling-section">
+    <h2 class="best-selling-title">Our Best Selling Products</h2>
+    <div class="best-selling-containers">
+        <!-- First container -->
+        <div class="best-selling-container">
+            <img src="images/single.jpg" alt="Best Seller 1" class="best-selling-img">
+            <div class="best-selling-name">Berry Yogurt Parfait</div>
+        </div>
+        <div class="best-selling-container">
+            <img src="images/vanilla.jpg" alt="Best Seller 2" class="best-selling-img">
+            <div class="best-selling-name">Granola Bowl</div>
+        </div>
+    </div>
+    <a href="Viewallproducts.html" class="explore-all-btn">Explore all our products</a>
+</section>
+
+
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-logo">
+                <img src="images/logo.svg" alt="Yogo Fusion Logo">
+                <span class="footer-brand"></span>
+            </div>
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Navigation</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#contact">Contact Us</a></li>
+                        <li><a href="viewallproducts.html">Menu</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#services">Our Services</a></li>
+                        <li><a href="#blog">Blog</a></li>
+                        <li><a href="#careers">Careers</a></li>
+                        <li><a href="#privacy">Privacy Policy</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <div class="social-links">
+                        <a href="#" class="social-link facebook" title="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="social-link whatsapp" title="WhatsApp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="#" class="social-link instagram" title="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-link tiktok" title="TikTok">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+                        <a href="#" class="social-link twitter" title="X (Twitter)">
+                            <i class="fab fa-x-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 Yogo Fusion All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="main.js"></script>
+    <script src="preload.js"></script>
+</body>
+</html>
+
+
+
+

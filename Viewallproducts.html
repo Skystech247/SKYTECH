@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yogo Fusion t</title>
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+<link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon">
+<link rel="icon" type="image/png" href="images/favicon.png">
+
+    <link rel="stylesheet" href="viewallproducts.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="spinner"></div>
+        <h1 class="preloader-logo"></h1>
+        <p class="preloader-text">Loading delicious treats...</p>
+    </div>
+    
+<!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+    <img src="images/logo.svg" alt="Yogo Fusion Logo" class="logo-img">
+    Yogo Fusion
+            </a>
+            
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="Viewallproducts.html">Menu</a></li>
+                <li><a href="Contactus.html">Contact Us</a></li>
+                
+                <li class="search-container">
+                    <input type="text" class="search-bar" placeholder="Search...">
+                    <button class="search-btn"><i class="fas fa-search"></i></button>
+                </li>
+                
+                <li class="auth-buttons">
+                    
+                    <a href="login.html" class="btn btn-signup">Login</a>
+                </li>
+            </ul>
+            
+            <div class="cart-icon" onclick="toggleCart()">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="cart-count" id="cartCount">3</span>
+            </div>
+            
+            <div class="menu-toggle" id="menuToggle" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Place this below your navbar in index.html -->
+<div class="hero-slider">
+    <div class="hero-slide active" style="background-image: url('images/vanilla.jpg');">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Welcome to Yogo Fusion</h1>
+            <a href="#order" class="hero-btn">Order Now</a>
+            <a href="#menu" class="hero-btn">Explore More</a>
+        </div>
+    </div>
+    <div class="hero-slide" style="background-image: url('images/grandnola2\ \(1\).jpg');">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Welcome to Yogo Fusion</h1>
+            <a href="#order" class="hero-btn">Order Now</a>
+            <a href="#menu" class="hero-btn">Explore More</a>
+        </div>
+    </div>
+    <div class="hero-slide" style="background-image: url('images/grandnola2\ \(2\).jpg');">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Welcome to Yogo Fusion</h1>
+            <a href="#order" class="hero-btn">Order Now</a>
+            <a href="#menu" class="hero-btn">Explore More</a>
+        </div>
+    </div>
+     <div class="hero-slide" style="background-image: url('images/Pastry_baking-processes-e1593464950587.jpg');">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Welcome to Yogo Fusion</h1>
+            <a href="#order" class="hero-btn">Order Now</a>
+            <a href="#menu" class="hero-btn">Explore More</a>
+        </div>
+    </div>
+     <div class="hero-slide" style="background-image: url('images/bread.jpg');">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Welcome to Yogo Fusion</h1>
+            <a href="#order" class="hero-btn">Order Now</a>
+            <a href="#menu" class="hero-btn">Explore More</a>
+        </div>
+    </div>
+     <div class="hero-slide" style="background-image: url('images/cupcake.jpg');">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Welcome to Yogo Fusion</h1>
+            <a href="#order" class="hero-btn">Order Now</a>
+            <a href="#menu" class="hero-btn">Explore More</a>
+        </div>
+    </div>
+     <div class="hero-slide" style="background-image: url('images/keto-strawberry-yogurt.jpeg');">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Welcome to Yogo Fusion</h1>
+            <a href="#order" class="hero-btn">Order Now</a>
+            <a href="#menu" class="hero-btn">Explore More</a>
+        </div>
+    </div>
+    <button class="hero-prev">&#10094;</button>
+    <button class="hero-next">&#10095;</button>
+</div>
+
+<!-- Menu Section -->
+    <section class="menu-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Explore Our Flavors</h2>
+                <p>Discover our wide range of delicious yogurt creations</p>
+            </div>
+            
+            <div class="menu-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="fruit">Fruit</button>
+                <button class="filter-btn" data-filter="chocolate">Chocolate</button>
+                <button class="filter-btn" data-filter="classic">Classic</button>
+                <button class="filter-btn" data-filter="seasonal">Seasonal</button>
+                <button class="filter-btn" data-filter="signature">Signature</button>
+            </div>
+            
+            <div class="menu-grid">
+                <!-- Product 1 -->
+                <div class="product-card" data-id="1" data-category="fruit signature">
+                    <div class="product-img">
+                        <span class="product-tag tag-popular">Popular</span>
+                        <img src="https://images.unsplash.com/photo-1488477304112-4944851de03d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Berry Blast Yogurt">
+                    </div>
+                    <div class="product-info">
+                        <h3>Berry Blast</h3>
+                        <p>A delicious mix of strawberries, blueberries, and raspberries on top of our creamy vanilla yogurt.</p>
+                        <span class="product-price">$6.99</span>
+                        <div class="product-btns">
+                            <button class="add-to-cart">Add to Cart</button>
+                            <button class="view-details">Details</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 2 -->
+                <div class="product-card" data-id="2" data-category="fruit signature">
+                    <div class="product-img">
+                        <span class="product-tag tag-popular">Popular</span>
+                        <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Tropical Paradise Yogurt">
+                    </div>
+                    <div class="product-info">
+                        <h3>Tropical Paradise</h3>
+                        <p>Escape to the tropics with our mango, pineapple, and coconut topped yogurt.</p>
+                        <span class="product-price">$7.49</span>
+                        <div class="product-btns">
+                            <button class="add-to-cart">Add to Cart</button>
+                            <button class="view-details">Details</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 3 -->
+                <div class="product-card" data-id="3" data-category="chocolate signature">
+                    <div class="product-img">
+                        <span class="product-tag tag-popular">Popular</span>
+                        <img src="https://images.unsplash.com/photo-1501443762994-82bd5dace89a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Chocolate Delight Yogurt">
+                    </div>
+                    <div class="product-info">
+                        <h3>Chocolate Delight</h3>
+                        <p>Indulge in our chocolate yogurt topped with brownie pieces, chocolate chips, and chocolate sauce.</p>
+                        <span class="product-price">$7.99</span>
+                        <div class="product-btns">
+                            <button class="add-to-cart">Add to Cart</button>
+                            <button class="view-details">Details</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 4 -->
+                <div class="product-card" data-id="4" data-category="classic">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1488900128323-21503983a07e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Greek Honey Yogurt">
+                    </div>
+                    <div class="product-info">
+                        <h3>Greek Honey</h3>
+                        <p>Our thick and creamy Greek yogurt drizzled with organic honey and topped with walnuts.</p>
+                        <span class="product-price">$6.49</span>
+                        <div class="product-btns">
+                            <button class="add-to-cart">Add to Cart</button>
+                            <button class="view-details">Details</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 5 -->
+                <div class="product-card" data-id="5" data-category="fruit">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1514995669114-6081e934b693?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Strawberry Fields Yogurt">
+                    </div>
+                    <div class="product-info">
+                        <h3>Strawberry Fields</h3>
+                        <p>Fresh strawberries and strawberry puree swirled into our creamy vanilla yogurt.</p>
+                        <span class="product-price">$6.99</span>
+                        <div class="product-btns">
+                            <button class="add-to-cart">Add to Cart</button>
+                            <button class="view-details">Details</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 6 -->
+                <div class="product-card" data-id="6" data-category="chocolate">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=627&q=80" alt="Cookies & Cream Yogurt">
+                    </div>
+                    <div class="product-info">
+                        <h3>Cookies & Cream</h3>
+                        <p>Vanilla yogurt mixed with chocolate cookie crumbles and topped with whipped cream.</p>
+                        <span class="product-price">$7.49</span>
+                        <div class="product-btns">
+                            <button class="add-to-cart">Add to Cart</button>
+                            <button class="view-details">Details</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 7 -->
+                <div class="product-card" data-id="7" data-category="seasonal">
+                    <div class="product-img">
+                        <span class="product-tag tag-seasonal">Seasonal</span>
+                        <img src="https://images.unsplash.com/photo-1488477304112-4944851de03d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Pumpkin Spice Yogurt">
+                    </div>
+                    <div class="product-info">
+                        <h3>Pumpkin Spice</h3>
+                        <p>Seasonal pumpkin yogurt with cinnamon, nutmeg, and graham cracker crumbles.</p>
+                        <span class="product-price">$7.99</span>
+                        <div class="product-btns">
+                            <button class="add-to-cart">Add to Cart</button>
+                            <button class="view-details">Details</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 8 -->
+                <div class="product-card" data-id="8" data-category="classic">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1488477304112-4944851de03d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Plain Perfection Yogurt">
+                    </div>
+                    <div class="product-info">
+                        <h3>Plain Perfection</h3>
+                        <p>Our classic plain yogurt - simple, creamy, and perfect for customizing with your favorite toppings.</p>
+                        <span class="product-price">$5.99</span>
+                        <div class="product-btns">
+                            <button class="add-to-cart">Add to Cart</button>
+                            <button class="view-details">Details</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 9 -->
+                <div class="product-card" data-id="9" data-category="fruit">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Blueberry Bliss Yogurt">
+                    </div>
+                    <div class="product-info">
+                        <h3>Blueberry Bliss</h3>
+                        <p>Creamy yogurt swirled with blueberry compote and topped with fresh blueberries.</p>
+                        <span class="product-price">$6.99</span>
+                        <div class="product-btns">
+                            <button class="add-to-cart">Add to Cart</button>
+                            <button class="view-details">Details</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 10 -->
+                <div class="product-card" data-id="10" data-category="signature">
+                    <div class="product-img">
+                        <span class="product-tag tag-new">New</span>
+                        <img src="https://images.unsplash.com/photo-1501443762994-82bd5dace89a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Caramel Pretzel Yogurt">
+                    </div>
+                    <div class="product-info">
+                        <h3>Caramel Pretzel</h3>
+                        <p>Sweet and salty perfection with vanilla yogurt, caramel sauce, and pretzel pieces.</p>
+                        <span class="product-price">$7.99</span>
+                        <div class="product-btns">
+                            <button class="add-to-cart">Add to Cart</button>
+                            <button class="view-details">Details</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 11 -->
+                <div class="product-card" data-id="11" data-category="seasonal">
+                    <div class="product-img">
+                        <span class="product-tag tag-seasonal">Seasonal</span>
+                        <img src="https://images.unsplash.com/photo-1488900128323-21503983a07e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Peppermint Bark Yogurt">
+                    </div>
+                    <div class="product-info">
+                        <h3>Peppermint Bark</h3>
+                        <p>Holiday favorite with chocolate yogurt, crushed peppermint candies, and white chocolate chips.</p>
+                        <span class="product-price">$7.99</span>
+                        <div class="product-btns">
+                            <button class="add-to-cart">Add to Cart</button>
+                            <button class="view-details">Details</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 12 -->
+                <div class="product-card" data-id="12" data-category="signature">
+                    <div class="product-img">
+                        <span class="product-tag tag-new">New</span>
+                        <img src="https://images.unsplash.com/photo-1488477304112-4944851de03d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Matcha Green Tea Yogurt">
+                    </div>
+                    <div class="product-info">
+                        <h3>Matcha Green Tea</h3>
+                        <p>Refreshing matcha green tea yogurt topped with honey and red bean paste.</p>
+                        <span class="product-price">$7.49</span>
+                        <div class="product-btns">
+                            <button class="add-to-cart">Add to Cart</button>
+                            <button class="view-details">Details</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+<footer>
+        <div class="footer-container">
+            <div class="footer-logo">
+                <img src="images/logo.svg" alt="Yogo Fusion Logo">
+                <span class="footer-brand"></span>
+            </div>
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Navigation</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#contact">Contact Us</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#services">Our Services</a></li>
+                        <li><a href="#blog">Blog</a></li>
+                        <li><a href="#careers">Careers</a></li>
+                        <li><a href="#privacy">Privacy Policy</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <div class="social-links">
+                        <a href="#" class="social-link facebook" title="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="social-link whatsapp" title="WhatsApp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="#" class="social-link instagram" title="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-link tiktok" title="TikTok">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+                        <a href="#" class="social-link twitter" title="X (Twitter)">
+                            <i class="fab fa-x-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 Yogo Fusion All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+
+
+
+
+    <script src="main.js"></script>
+    <script src="menu.js"></script>
+    <script src="preload.js"></script>
+    <script src="cart.js"></script>
+
+</body>
+</html>
